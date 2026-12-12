@@ -2,7 +2,7 @@
 # En caso de incidencias, contactar con alejandro2196vr@gmail.com
 # -*- coding: utf-8 -*-
 """
-Ventana principal de la aplicación EcoReport SEMI.
+Ventana principal de la aplicación EcoReport.
 """
 from PyQt5.QtWidgets import QMainWindow, QTabWidget, QStatusBar, QAction, QMessageBox, QFileDialog
 from PyQt5.QtCore import Qt, pyqtSlot
@@ -36,7 +36,7 @@ class MainWindow(QMainWindow):
                                  "Consulte el log para más detalles.")
 
     def init_ui(self):
-        self.setWindowTitle(f"EcoReport SEMI v{config.APP_VERSION}")
+        self.setWindowTitle(f"EcoReport v{config.APP_VERSION}")
         self.setMinimumSize(1024, 768) # Ajusta según necesidad
         # Para el icono, asegúrate de tener un archivo 'icon.ico' en la carpeta 'resources'
         # y que config.py tenga una variable ICON_PATH = "resources/icon.ico" o similar
@@ -140,10 +140,11 @@ class MainWindow(QMainWindow):
     def mostrar_acerca_de(self):
         try:
             log_message("Mostrando diálogo 'Acerca de'.", "info")
-            QMessageBox.about(self, "Acerca de EcoReport SEMI",
-                              f"EcoReport SEMI v{config.APP_VERSION}\n\n"
+            QMessageBox.about(self, "Acerca de EcoReport",
+                              f"EcoReport v{config.APP_VERSION}\n\n"
                               "Sistema de generación de informes de ecocardioscopia clínica "
-                              "basado en los parámetros de la SEMI.\n\n"
+                              "basado en las recomendaciones de la SEMI.\n"
+                              "Proyecto independiente, sin vinculación oficial con la SEMI.\n\n"
                               f"{config.APP_AUTHOR_SIGNATURE}")
         except Exception as e:
             log_message(f"Error al mostrar 'Acerca de': {e}", "error", exc_info=True)

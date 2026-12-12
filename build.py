@@ -2,7 +2,7 @@
 # En caso de incidencias, contactar con alejandro2196vr@gmail.com
 # -*- coding: utf-8 -*-
 """
-Script para generar el ejecutable de EcoReport SEMI usando PyInstaller.
+Script para generar el ejecutable de EcoReport usando PyInstaller.
 """
 import os
 import subprocess
@@ -10,11 +10,11 @@ import shutil
 import sys
 
 
-APP_NAME = "EcoReportSEMI"
+APP_NAME = "EcoReport"
 ENTRY_POINT = "main.py" # Script principal de la aplicación
 ICON_FILE = os.path.join("resources", "icon.ico") # Asegúrate que este archivo exista
-SOURCE_SUBFOLDER = "ecoreport_semi"
-RESOURCES_FOLDER_SOURCE = os.path.join(SOURCE_SUBFOLDER, "resources") # Ej: "ecoreport_semi/resources"
+SOURCE_SUBFOLDER = "ecoreport"
+RESOURCES_FOLDER_SOURCE = os.path.join(SOURCE_SUBFOLDER, "resources") # Ej: "ecoreport/resources"
 RESOURCES_FOLDER_DEST_IN_BUNDLE = "resources" # <<< --- Este es el nombre de la carpeta DENTRO del bundle
 
 def check_dependencies():
@@ -68,7 +68,7 @@ def build_executable():
         # El formato es "origen_ruta_completa{os.pathsep}destino_en_bundle"
         # os.pathsep es ';' en Windows, ':' en Linux/macOS
         # PyInstaller recomienda usar ':' como separador en la opción y él lo maneja.
-        # Si RESOURCES_FOLDER_SOURCE es "ecoreport_semi/resources" y quieres que se llame "resources" en el bundle:
+        # Si RESOURCES_FOLDER_SOURCE es "ecoreport/resources" y quieres que se llame "resources" en el bundle:
         pyinstaller_options.extend(['--add-data', f"{RESOURCES_FOLDER_SOURCE}{os.pathsep}{RESOURCES_FOLDER_DEST_IN_BUNDLE}"])
         print(f"Incluyendo datos de la carpeta: {RESOURCES_FOLDER_SOURCE} como '{RESOURCES_FOLDER_DEST_IN_BUNDLE}' en el bundle.")
     else:
@@ -76,7 +76,7 @@ def build_executable():
 
        # Para incluir la carpeta 'resources'
     # La ruta a 'resources' debe ser relativa al script build.py o absoluta.
-    # Si build.py está en la raíz de ecoreport_semi, y resources también:
+    # Si build.py está en la raíz de ecoreport, y resources también:
     resources_path = "resources" 
     if os.path.exists(resources_path):
         # El formato es "origen:destino_en_bundle" o "origen;destino_en_bundle" en Windows
@@ -117,7 +117,7 @@ def build_executable():
         return False
 
 if __name__ == "__main__":
-    print("Iniciando proceso de construcción para EcoReport SEMI...")
+    print("Iniciando proceso de construcción para EcoReport...")
     if not check_dependencies():
         print("\nProceso de construcción detenido debido a dependencias faltantes.")
         sys.exit(1)

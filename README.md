@@ -1,10 +1,18 @@
-# EcoReport SEMI - Asistente de Ecocardioscopia Clínica
+# EcoReport - Asistente de Ecocardioscopia Clínica
 
-Este programa es un asistente diseñado para facilitar la generación de informes de ecocardioscopia clínica a pie de cama, basado en los parámetros y guías de la Sociedad Española de Medicina Interna (SEMI).
+> **Prototipo.** No es un producto sanitario. Para su desarrollo no se utilizaron datos reales de pacientes.
+> Proyecto personal e independiente, **sin vinculación oficial con la Sociedad Española de Medicina Interna (SEMI)**.
+
+Este programa es un asistente diseñado para facilitar la generación de informes de ecocardioscopia clínica a pie de cama, basado en las recomendaciones de la Sociedad Española de Medicina Interna (SEMI).
 
 ## Descripción
 
 El objetivo principal es agilizar el proceso de documentación post-ecocardioscopia, permitiendo al personal médico introducir los hallazgos de manera estructurada y generar un informe narrativo coherente.
+
+### Problema que aborda
+
+* **Ítems olvidados:** al redactar el informe de memoria es fácil omitir parámetros; el formulario estructurado obliga a recorrerlos todos (o a marcarlos como "No Valorado").
+* **Informes heterogéneos:** cada profesional redacta de forma distinta; la herramienta unifica la estructura y la redacción del informe.
 
 ## Advertencias Importantes y Limitaciones de Uso
 
@@ -37,16 +45,16 @@ El objetivo principal es agilizar el proceso de documentación post-ecocardiosco
 
 1.  **Clonar el repositorio (si aplica):**
     ```bash
-    git clone [https://github.com/TU_USUARIO/asistente-ecocardioscopia.git](https://github.com/TU_USUARIO/asistente-ecocardioscopia.git)
+    git clone https://github.com/aljVe/asistente-ecocardioscopia.git
     cd asistente-ecocardioscopia
     ```
 2.  **Crear un entorno virtual:**
-    (Dentro de la carpeta "Asistente de ecocardioscopia")
+    (Dentro de la carpeta "asistente-ecocardioscopia")
     ```bash
     python -m venv .venv
     ```
 3.  **Activar el entorno virtual:**
-    * Windows (Command Prompt/PowerShell en Terminal de Cursor):
+    * Windows (Command Prompt/PowerShell):
         ```bash
         .venv\Scripts\activate
         ```
@@ -63,16 +71,16 @@ El objetivo principal es agilizar el proceso de documentación post-ecocardiosco
 ## Uso
 
 1.  Asegúrate de que el entorno virtual esté activado.
-2.  Navega a la carpeta raíz del proyecto "Asistente de ecocardioscopia" en el terminal.
+2.  Navega a la carpeta raíz del proyecto "asistente-ecocardioscopia" en el terminal.
 3.  Ejecuta la aplicación:
     ```bash
-    python ecoreport_semi/main.py
+    python ecoreport/main.py
     ```
 
 ## Cómo Generar el Ejecutable (`.exe`)
 
 1.  Asegúrate de que el entorno virtual esté activado y `PyInstaller` esté listado en `requirements.txt` e instalado.
-2.  Desde la carpeta raíz "Asistente de ecocardioscopia", ejecuta:
+2.  Desde la carpeta raíz "asistente-ecocardioscopia", ejecuta:
     ```bash
     python build.py
     ```

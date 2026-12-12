@@ -2,7 +2,7 @@
 # En caso de incidencias, contactar con alejandro2196vr@gmail.com
 # -*- coding: utf-8 -*-
 """
-Configuraciones y constantes para la aplicación EcoReport SEMI.
+Configuraciones y constantes para la aplicación EcoReport.
 Valores de referencia basados en el infograma SEMI 'ecoscopia_en_icc_v05.pdf'.
 """
 import os
@@ -11,7 +11,7 @@ from datetime import datetime
 
 # --- Definición de Rutas Base ---
 PROJECT_ROOT = os.path.dirname(os.path.abspath(__file__)) 
-# RESOURCES_DIR_DEV debe apuntar a ecoreport_semi/resources
+# RESOURCES_DIR_DEV debe apuntar a ecoreport/resources
 RESOURCES_DIR_DEV = os.path.join(PROJECT_ROOT, "resources")
 LOG_DIR = os.path.join(PROJECT_ROOT, "logs") # Directorio para logs
 
@@ -22,7 +22,7 @@ if not os.path.exists(LOG_DIR):
     except OSError as e:
         print(f"Advertencia: No se pudo crear el directorio de logs en {LOG_DIR}: {e}")
         # Fallback al directorio actual si falla la creación en la ubicación preferida
-        LOG_DIR = os.path.join(os.getcwd(), "ecoreport_semi_logs") # Evitar conflicto si ya existe 'logs'
+        LOG_DIR = os.path.join(os.getcwd(), "ecoreport_logs") # Evitar conflicto si ya existe 'logs'
         try:
             os.makedirs(LOG_DIR, exist_ok=True)
             print(f"Usando directorio de logs alternativo: {LOG_DIR}")
@@ -53,8 +53,8 @@ def resource_path(relative_path: str) -> str:
 LOG_FILE_PATH = os.path.join(LOG_DIR, f"ecoreport_log_{datetime.now().strftime('%Y%m%d')}.log")
 
 # --- Información de la Aplicación ---
-APP_VERSION = "1.0.0"
-APP_NAME = "EcoReport SEMI"
+APP_VERSION = "1.5.0"
+APP_NAME = "EcoReport"
 APP_AUTHOR_SIGNATURE = "Creado por Alejandro Venegas Robles. Contacto: alejandro2196vr@gmail.com"
 
 # --- Opcional: Ruta al Icono ---

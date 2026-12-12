@@ -17,10 +17,10 @@ def main():
     setup_exception_handling()
     # --- FIN: Marcador para localización de errores (Configuración Global) ---
     try:
-        log_message("Iniciando la aplicación EcoReport SEMI.", "info")
+        log_message("Iniciando la aplicación EcoReport.", "info")
         
         app = QApplication(sys.argv)
-        app.setApplicationName("EcoReport SEMI")
+        app.setApplicationName("EcoReport")
         app.setApplicationVersion("1.0.0") # Puedes obtener esto de config.py
 
         main_window = MainWindow()

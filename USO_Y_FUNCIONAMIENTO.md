@@ -1,4 +1,4 @@
-# Guía de Uso y Funcionamiento del Asistente de Ecocardioscopia (EcoReport SEMI)
+# Guía de Uso y Funcionamiento del Asistente de Ecocardioscopia (EcoReport)
 
 Este documento describe cómo utilizar el Asistente de Ecocardioscopia y explica cómo la entrada de datos afecta la generación del informe final.
 

@@ -2,7 +2,7 @@
 # En caso de incidencias, contactar con alejandro2196vr@gmail.com
 # -*- coding: utf-8 -*-
 """
-Utilidades para el manejo de errores y logging en EcoReport SEMI.
+Utilidades para el manejo de errores y logging en EcoReport.
 """
 import sys
 import traceback
@@ -18,7 +18,7 @@ def _get_logger():
     if _logger is None:
         # --- INICIO: Marcador para localización de errores (Config Logger) ---
         try:
-            _logger = logging.getLogger("EcoReportSEMI")
+            _logger = logging.getLogger("EcoReport")
             _logger.setLevel(logging.DEBUG) # Nivel mínimo para capturar todo
 
             # Evitar añadir manejadores múltiples si se llama varias veces (aunque no debería)
@@ -40,13 +40,13 @@ def _get_logger():
                 console_handler.setLevel(logging.INFO) # Loguear INFO y superior a consola
                 _logger.addHandler(console_handler)
             
-            _logger.info(f"Logger 'EcoReportSEMI' configurado. Log en: {config.LOG_FILE_PATH}")
+            _logger.info(f"Logger 'EcoReport' configurado. Log en: {config.LOG_FILE_PATH}")
         except Exception as e:
             # Error configurando el logger, usar print como fallback
             print(f"CRITICAL: Error configurando el logger: {e}\n{traceback.format_exc()}")
             # Configurar un logger básico como fallback si todo falla
             logging.basicConfig(level=logging.DEBUG)
-            _logger = logging.getLogger("EcoReportSEMI_fallback")
+            _logger = logging.getLogger("EcoReport_fallback")
             _logger.error(f"Fallback logger activado debido a error: {e}")
         # --- FIN: Marcador para localización de errores (Config Logger) ---
     return _logger
