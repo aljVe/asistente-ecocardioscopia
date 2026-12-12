@@ -27,7 +27,7 @@ El objetivo principal es agilizar el proceso de documentación post-ecocardiosco
 ## Características Principales (Versión Actual)
 
 * Interfaz gráfica de usuario intuitiva para la entrada de datos ecocardiográficos.
-* Campos de datos basados en el infograma "Ecocardiografía en Insuficiencia Cardíaca" de la SEMI.
+* Campos de datos basados en la infografía "Ecocardioscopia en insuficiencia cardiaca" de la SEMI ([documento original en la web de la SEMI](https://fesemi.org/sites/default/files/documentos/publicaciones/ecoscopia_en_icc_v05.pdf)).
 * Opciones para marcar parámetros individuales como "No Valorado".
 * Generación automática de un informe en formato de texto narrativo (los campos vacíos se omiten).
 * Previsualización del informe dentro de la aplicación.

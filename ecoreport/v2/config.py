@@ -3,7 +3,8 @@
 # -*- coding: utf-8 -*-
 """
 Configuraciones y constantes para la aplicación EcoReport.
-Valores de referencia basados en el infograma SEMI 'ecoscopia_en_icc_v05.pdf'.
+Valores de referencia basados en la infografía de la SEMI 'ecoscopia_en_icc_v05.pdf'
+(fuente: https://fesemi.org/sites/default/files/documentos/publicaciones/ecoscopia_en_icc_v05.pdf).
 """
 import os
 import sys
